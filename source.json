@@ -1,6 +1,21 @@
 {
   "owner": "HaaLeo",
   "repo": "publish-vscode-extension",
-  "version": "",
-  "url": "https://github.com/HaaLeo/publish-vscode-extension"
+  "version": "v2.2.0",
+  "commit_sha": "f72f8a435f000ee1119a21d8344a492cb3f116e7",
+  "url": "https://github.com/HaaLeo/publish-vscode-extension",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "node_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/HaaLeo/publish-vscode-extension/v2.2.0/sha256-f21b7a6183be359faa74c2c79ae3c609d3e894e9da643d2f285eeca525474a24.tar.gz",
+    "sha256": "f21b7a6183be359faa74c2c79ae3c609d3e894e9da643d2f285eeca525474a24",
+    "size_bytes": 19473631
+  },
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/HaaLeo/publish-vscode-extension/v2.2.0/sha256-f76dfa018e103bc28c283ad632cfbbfbb793359805ea7efa856dffe16b4d25d7.tar.gz",
+    "sha256": "f76dfa018e103bc28c283ad632cfbbfbb793359805ea7efa856dffe16b4d25d7",
+    "size_bytes": 4291353
+  }
 }
